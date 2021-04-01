@@ -1,0 +1,1 @@
+[Click here to redirect](https://discord.gg/4rjwDhvDCF)
